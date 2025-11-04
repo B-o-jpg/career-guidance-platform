@@ -1,0 +1,97 @@
+[debug] [2025-11-04T16:57:56.440Z] ----------------------------------------------------------------------
+[debug] [2025-11-04T16:57:56.467Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\USER\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js init
+[debug] [2025-11-04T16:57:56.468Z] CLI Version:   14.23.0
+[debug] [2025-11-04T16:57:56.468Z] Platform:      win32
+[debug] [2025-11-04T16:57:56.469Z] Node Version:  v22.15.0
+[debug] [2025-11-04T16:57:56.470Z] Time:          Tue Nov 04 2025 18:57:56 GMT+0200 (South Africa Standard Time)
+[debug] [2025-11-04T16:57:56.470Z] ----------------------------------------------------------------------
+[debug] 
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  C:\Users\USER\career-guidance-platform
+
+[info] 
+=== Project Setup
+[info] 
+[info] First, let's associate this project directory with a Firebase project.
+[info] You can create multiple project aliases by running firebase use --add, 
+[info] 
+[debug] [2025-11-04T17:03:41.912Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-11-04T17:03:41.913Z] > authorizing via signed-in user (boitumelompelane7@gmail.com)
+[debug] [2025-11-04T17:03:41.915Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:41.915Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:41.917Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 [none]
+[debug] [2025-11-04T17:03:43.232Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 200
+[debug] [2025-11-04T17:03:43.233Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 {"projectId":"career-guidance-platform-78892","projectNumber":"467456748415","displayName":"career-guidance-platform","name":"projects/career-guidance-platform-78892","resources":{"hostingSite":"career-guidance-platform-78892"},"state":"ACTIVE","etag":"1_29a5e0b3-c09b-4643-977d-ba2a892a63e2"}
+[info] i  Using project career-guidance-platform-78892 (career-guidance-platform) . 
+[info] 
+=== Firestore Setup
+[info] i  firestore: ensuring required API firestore.googleapis.com is enabled... 
+[debug] [2025-11-04T17:03:43.275Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:43.275Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:43.276Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases [none]
+[debug] [2025-11-04T17:03:44.525Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases 200
+[debug] [2025-11-04T17:03:44.526Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases {"databases":[{"name":"projects/career-guidance-platform-78892/databases/(default)","uid":"d9c93b33-4d3a-40e4-b450-4575837c229e","createTime":"2025-11-04T14:25:31.414279Z","updateTime":"2025-11-04T14:25:31.414279Z","locationId":"africa-south1","type":"FIRESTORE_NATIVE","concurrencyMode":"PESSIMISTIC","versionRetentionPeriod":"3600s","earliestVersionTime":"2025-11-04T16:03:44.268071Z","appEngineIntegrationMode":"DISABLED","pointInTimeRecoveryEnablement":"POINT_IN_TIME_RECOVERY_DISABLED","deleteProtectionState":"DELETE_PROTECTION_DISABLED","databaseEdition":"STANDARD","freeTier":true,"realtimeUpdatesMode":"REALTIME_UPDATES_MODE_ENABLED","etag":"IK6r44P92JADMJz+hITd2JAD"}]}
+[info] 
+[info] Firestore Security Rules allow you to define how and when to allow
+[info] requests. You can keep these rules in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-04T17:03:48.064Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:48.064Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:48.065Z] >>> [apiv2][query] GET https://firebaserules.googleapis.com/v1/projects/career-guidance-platform-78892/releases pageSize=10&pageToken=
+[debug] [2025-11-04T17:03:49.501Z] <<< [apiv2][status] GET https://firebaserules.googleapis.com/v1/projects/career-guidance-platform-78892/releases 200
+[debug] [2025-11-04T17:03:49.501Z] <<< [apiv2][body] GET https://firebaserules.googleapis.com/v1/projects/career-guidance-platform-78892/releases {}
+[info] i  firestore.rules is unchanged 
+[info] 
+[info] Firestore indexes allow you to perform complex queries while
+[info] maintaining performance that scales with the size of the result
+[info] set. You can keep index definitions in your project directory
+[info] and publish them with firebase deploy.
+[info] 
+[debug] [2025-11-04T17:03:50.644Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:50.644Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:50.645Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:50.645Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:50.647Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/indexes [none]
+[debug] [2025-11-04T17:03:50.651Z] >>> [apiv2][query] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* [none]
+[debug] [2025-11-04T17:03:51.599Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/indexes 200
+[debug] [2025-11-04T17:03:51.600Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/indexes {}
+[debug] [2025-11-04T17:03:51.653Z] <<< [apiv2][status] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* 200
+[debug] [2025-11-04T17:03:51.653Z] <<< [apiv2][body] GET https://firestore.googleapis.com/v1/projects/career-guidance-platform-78892/databases/(default)/collectionGroups/-/fields?filter=indexConfig.usesAncestorConfig=false OR ttlConfig:* {"fields":[{"name":"projects/career-guidance-platform-78892/databases/(default)/collectionGroups/__default__/fields/*","indexConfig":{"indexes":[{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"ASCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","order":"DESCENDING"}],"state":"READY"},{"queryScope":"COLLECTION","fields":[{"fieldPath":"*","arrayConfig":"CONTAINS"}],"state":"READY"}]}}]}
+[info] i  Downloaded the existing Firestore indexes from the Firebase console 
+[info] i  firestore.indexes.json is unchanged 
+[info] +  Wrote firestore.indexes.json 
+[info] 
+=== Hosting Setup
+[debug] [2025-11-04T17:03:51.666Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:51.667Z] Checked if tokens are valid: true, expires at: 1762278606401
+[debug] [2025-11-04T17:03:51.667Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 [none]
+[debug] [2025-11-04T17:03:52.522Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 200
+[debug] [2025-11-04T17:03:52.523Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/career-guidance-platform-78892 {"projectId":"career-guidance-platform-78892","projectNumber":"467456748415","displayName":"career-guidance-platform","name":"projects/career-guidance-platform-78892","resources":{"hostingSite":"career-guidance-platform-78892"},"state":"ACTIVE","etag":"1_29a5e0b3-c09b-4643-977d-ba2a892a63e2"}
+[info] 
+[info] Your public directory is the folder (relative to your project directory) that
+[info] will contain Hosting assets to be uploaded with firebase deploy. If you
+[info] have a build process for your assets, use your build's output directory.
+[info] 
+[info] 
+[info] i  Detected a .git folder at C:\Users\USER\career-guidance-platform 
+[info] i  Authorizing with GitHub to upload your service account to a GitHub repository's secrets store. 
+[info] 
+[info] Visit this URL on this device to log in:
+[info] https://github.com/login/oauth/authorize?client_id=89cf50f02ac6aaed3484&state=1024482195&redirect_uri=http%3A%2F%2Flocalhost%3A9005&scope=read%3Auser%20repo%20public_repo
+[info] 
+[info] Waiting for authentication...
+[debug] [2025-11-04T17:05:58.100Z] Error: spawn cmd ENOENT
+    at ChildProcess._handle.onexit (node:internal/child_process:285:19)
+    at onErrorNT (node:internal/child_process:483:16)
+    at process.processTicksAndRejections (node:internal/process/task_queues:90:21)
+[error] 
+[error] Error: An unexpected error has occurred.
